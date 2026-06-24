@@ -1,0 +1,9 @@
+../Core/Src/main.c:135:6:timer_callback	24	static
+../Core/Src/main.c:176:6:StartDefaultTask	224	static
+../Core/Src/main.c:240:5:main	16	static
+../Core/Src/main.c:304:6:SystemClock_Config	96	static
+../Core/Src/main.c:362:8:LowPassFilter	48	static
+../Core/Src/main.c:368:8:LinearMap	48	static
+../Core/Src/main.c:379:6:CMCalculation	88	static
+../Core/Src/main.c:414:6:HAL_TIM_PeriodElapsedCallback	16	static
+../Core/Src/main.c:432:6:Error_Handler	4	static,ignoring_inline_asm
